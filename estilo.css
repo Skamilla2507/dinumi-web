@@ -1,0 +1,25 @@
+@font-face{font-family:"Baloo 2";font-weight:800;src:url(baloo_800.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"Baloo 2";font-weight:600;src:url(baloo_600.woff2) format("woff2");font-display:swap}
+:root{--tinta:#2b2a4c;--suave:#5b5a7a;--fondo:#fffaf0;--sol:#ffd23f;--verde:#2f7a34;--borde:#2b2a4c22;--tarjeta:#ffffff}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--fondo);color:var(--tinta);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--verde);font-weight:600}
+.cabeza{background:var(--sol);background:radial-gradient(ellipse at 50% 30%,#fff3b8 0,var(--sol) 70%);text-align:center;padding:28px 16px 0;overflow:hidden}
+.cabeza .logo{width:min(420px,86vw);height:auto;display:block;margin:0 auto}
+.cabeza .dinos{width:min(620px,96vw);height:auto;display:block;margin:12px auto -6px}
+.idiomas{display:flex;gap:8px;justify-content:center;margin:14px 0 0}
+.idiomas a{background:#fff;border-radius:999px;padding:6px 14px;text-decoration:none;color:var(--tinta);font-size:15px;box-shadow:0 1px 0 var(--borde)}
+main{max-width:720px;margin:0 auto;padding:28px 16px 56px}
+h1,h2,h3{font-family:"Baloo 2",system-ui,sans-serif;line-height:1.2}
+h1{font-size:2rem;font-weight:800;margin:0 0 4px}
+h2{font-size:1.35rem;font-weight:800;margin:32px 0 8px}
+h3{font-size:1.1rem;font-weight:600;margin:22px 0 4px}
+p,li{margin:0 0 12px}
+ul{padding-left:22px}
+.fecha{color:var(--suave);margin:0 0 20px}
+.contacto{background:var(--tarjeta);border:1px solid var(--borde);border-radius:16px;padding:16px 18px;margin:20px 0}
+.contacto strong{display:block;font-family:"Baloo 2",system-ui,sans-serif;font-size:1.1rem}
+.separa{border:0;border-top:2px dashed var(--borde);margin:52px 0}
+.pie{text-align:center;color:var(--suave);font-size:15px;padding:0 16px 40px}
+.pie img{width:56px;height:56px;border-radius:13px;display:block;margin:0 auto 8px}
